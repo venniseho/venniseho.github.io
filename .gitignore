@@ -1,0 +1,12 @@
+# Private source material: never commit or publish.
+_reference/
+SOP*
+**/SOP*
+.preview/
+.venv/
+node_modules/
+dist/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.log
