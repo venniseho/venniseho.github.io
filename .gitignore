@@ -1,5 +1,6 @@
 # Private source material: never commit or publish.
 _reference/
+/assets/documents/research/contour-integration-manuscript.pdf
 SOP*
 **/SOP*
 .preview/

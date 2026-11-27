@@ -14,6 +14,8 @@ PUBLIC_FILES = (
     "assets/images/profile.jpg",
     "assets/images/favicon.svg",
     "assets/documents/CV.pdf",
+    "assets/documents/research/closure-metrics-report.pdf",
+    "assets/documents/research/perceptual-grouping-poster.pdf",
 )
 
 
